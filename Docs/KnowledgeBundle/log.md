@@ -4,6 +4,14 @@ title: Log de Atualizações do Knowledge Bundle
 description: Histórico cronológico de mudanças na base de conhecimento
 ---
 
+## 2026-12-23 — Versão 0.1.0 e a sequência até a entrega
+
+- `ProjectSettings.asset`: `bundleVersion` de `1.0` para `0.1.0`. Editado direto no arquivo, sem
+  Editor alcançável. Nenhum script lê a versão.
+- `plano_da_build.md`: sequência de 6 passos até a Release, regra de versão, item 1.4 fechado.
+- `CLAUDE.md`: nome atual do repositório.
+- **Não verificado:** sem Unity nesta sessão — nada foi compilado, nenhuma suíte rodou.
+
 ## 2026-10-22 — Build pelo GitHub Actions
 
 O Vini perguntou se havia uma build pronta no repositório. Não havia: `Builds/` está no
