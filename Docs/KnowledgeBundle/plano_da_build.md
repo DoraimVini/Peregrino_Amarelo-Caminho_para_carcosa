@@ -22,6 +22,7 @@ A tag no Git é `v` + `bundleVersion` e só se cria **depois** do passo 5.
 
 | passo | o que fazer | quem | pronto quando |
 |---|---|---|---|
+| 0 | Upgrade para a Unity 6.7 LTS — ver [upgrade_unity_67.md](upgrade_unity_67.md) | Unity do Vini + agente | suítes verdes na 6.7 |
 | 1 | Abrir na Unity, compilar e rodar EditMode e PlayMode | Unity do Vini | 0 falhas |
 | 2 | Playtest de ponta a ponta (roteiro no Bloco 3) | Vini | chegou ao fim; achados anotados |
 | 3 | Corrigir os achados; bloqueios de progresso primeiro. Decidir o vai e vem da Byakhee e a caixa de fala que cobre meia tela na luta do Rei | Vini decide, agente corrige | suíte verde e trecho rejogado |

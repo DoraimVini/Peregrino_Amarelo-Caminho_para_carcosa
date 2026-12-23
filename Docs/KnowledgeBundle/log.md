@@ -4,6 +4,13 @@ title: Log de Atualizações do Knowledge Bundle
 description: Histórico cronológico de mudanças na base de conhecimento
 ---
 
+## 2026-12-23 — Preparação do upgrade para a Unity 6.7 LTS
+
+- `Packages/manifest.json`: `com.unity.pipeline` 0.6.0-exp.1 → 1.0.1.
+- `CLAUDE.md`, `Assets/Scripts/CLAUDE.md`, `renamed_apis.md`: referência passa à 6000.7.
+- Novo `upgrade_unity_67.md` (riscos e roteiro); `plano_da_build.md` ganha o passo 0.
+- **Não verificado:** nada foi aberto nem compilado na 6.7.
+
 ## 2026-12-23 — Versão 0.1.0 e a sequência até a entrega
 
 - `ProjectSettings.asset`: `bundleVersion` de `1.0` para `0.1.0`. Editado direto no arquivo, sem

@@ -37,7 +37,7 @@ the opposite of what a solo developer with no team needs.
 
 1. **Documentation before assertion.** This project's exact engine ships its own offline
    reference at
-   `C:\Program Files\Unity\Hub\Editor\6000.4.4f1\Editor\Data\Documentation\en\ScriptReference\`.
+   `C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Data\Documentation\en\ScriptReference\`.
    Consult it — and quote it — before using or explaining any Unity API. Never answer Unity
    behavior from memory alone; the engine renames APIs between versions
    (`Rigidbody2D.velocity` → `linearVelocity`).
@@ -65,7 +65,7 @@ the opposite of what a solo developer with no team needs.
 > usa "Caminho para Carcosa".**
 
 ## 1. Contexto Geral
-- Engine: Unity 6000.4.4f1, 2D isométrico.
+- Engine: **Unity 6.7 LTS (6000.7.0f1)**, 2D isométrico. Upgrade a partir da 6000.4.4f1 decidido pelo Vini em 2026-12-23; roteiro e estado em `Docs/KnowledgeBundle/upgrade_unity_67.md`. Comentários que citam "a doc da 6000.4" são registro histórico.
 - Linguagem: C#, com separação estrita entre lógica pura (POCO) e adaptadores Unity.
 - Gênero: **combate + exploração com horror cósmico** (referência de estrutura: Zelda), decidido pelo Vini em **2026-09-01**. Dificuldade moderada. O horror cósmico permanece como núcleo **tonal e narrativo**; a **furtividade deixa de ser pilar e vira ferramenta opcional**.
 
@@ -115,11 +115,11 @@ Os `MonoBehaviour` em `FavelaAmarela.Runtime.*` e nas pastas `Player/`, `Enemies
 Exemplos canônicos a seguir (não inventar um padrão novo): `CultistaFSM` (Core) + `CultistaAI` (Runtime); `ResilienciaMental` (Core) + `PlayerMovement`/`PlayerStealthState` (Player) + `ResilienciaBar` (UI).
 
 ## 3. Fontes de documentação obrigatórias
-Antes de usar uma API da Unity que você não tenha certeza absoluta (assinatura, comportamento, ou se foi renomeada/removida), **consulte a documentação oficial da versão exata do projeto (Unity 6.4 / 6000.4)** em vez de confiar em memória de versões antigas:
-- Manual: https://docs.unity3d.com/6000.4/Documentation/Manual/index.html
-- Script Reference: https://docs.unity3d.com/6000.4/Documentation/ScriptReference/index.html
+Antes de usar uma API da Unity que você não tenha certeza absoluta (assinatura, comportamento, ou se foi renomeada/removida), **consulte a documentação oficial da versão exata do projeto (Unity 6.7 / 6000.7)** em vez de confiar em memória de versões antigas:
+- Manual: https://docs.unity.com/en-us/engine/6000.7/manual
+- Script Reference: https://docs.unity.com/en-us/engine/6000.7/script-reference
 
-Isso importa porque a Unity 6 renomeou/alterou APIs comuns (ex.: `Rigidbody2D.velocity` → `Rigidbody2D.linearVelocity`, já refletido em `PlayerMovement.cs`). Nunca assuma o nome de uma API de "Unity clássico" sem checar a Script Reference da 6000.4 primeiro.
+Isso importa porque a Unity 6 renomeou/alterou APIs comuns (ex.: `Rigidbody2D.velocity` → `Rigidbody2D.linearVelocity`, já refletido em `PlayerMovement.cs`). Nunca assuma o nome de uma API de "Unity clássico" sem checar a Script Reference da 6000.7 primeiro.
 
 Para as classes `Core/` (POCO), não existe documentação "Unity" a seguir — são C# puro. Siga as convenções padrão de C#/.NET (nullable reference types, `IDisposable`, `readonly struct`, etc.) e não introduza nenhum tipo/atributo da `UnityEngine` além do já permitido em `Assets/Scripts/Core/CLAUDE.md`. Na dúvida sobre um recurso de linguagem C#, prefira a documentação oficial da Microsoft (learn.microsoft.com/dotnet/csharp) a suposições.
 
