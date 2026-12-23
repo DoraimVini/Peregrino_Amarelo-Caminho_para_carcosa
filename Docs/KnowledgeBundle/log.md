@@ -4,6 +4,14 @@ title: Log de Atualizações do Knowledge Bundle
 description: Histórico cronológico de mudanças na base de conhecimento
 ---
 
+## 2026-12-23 — Primeira abertura na Unity 6000.7.1f1
+
+- O Console não traz nenhum erro de C#. Triagem completa em `upgrade_unity_67.md`.
+- `bar_trilho_ornado.png.meta`: recorte 128×16 → 84×7 e borda zero → `{10,1,12,1}`. O sprite do
+  trilho das barras não era gerado; a borda decidida em 2026-09-09 não estava no recorte.
+- `CLAUDE.md`: versão instalada é a 6000.7.1f1.
+- **Não verificado:** o trilho na tela, o conserto do Burst e o resultado das suítes na 6.7.
+
 ## 2026-12-23 — Preparação do upgrade para a Unity 6.7 LTS
 
 - `Packages/manifest.json`: `com.unity.pipeline` 0.6.0-exp.1 → 1.0.1.

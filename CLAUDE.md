@@ -37,7 +37,7 @@ the opposite of what a solo developer with no team needs.
 
 1. **Documentation before assertion.** This project's exact engine ships its own offline
    reference at
-   `C:\Program Files\Unity\Hub\Editor\6000.7.0f1\Editor\Data\Documentation\en\ScriptReference\`.
+   `C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Documentation\en\ScriptReference\`.
    Consult it — and quote it — before using or explaining any Unity API. Never answer Unity
    behavior from memory alone; the engine renames APIs between versions
    (`Rigidbody2D.velocity` → `linearVelocity`).
@@ -65,7 +65,7 @@ the opposite of what a solo developer with no team needs.
 > usa "Caminho para Carcosa".**
 
 ## 1. Contexto Geral
-- Engine: **Unity 6.7 LTS (6000.7.0f1)**, 2D isométrico. Upgrade a partir da 6000.4.4f1 decidido pelo Vini em 2026-12-23; roteiro e estado em `Docs/KnowledgeBundle/upgrade_unity_67.md`. Comentários que citam "a doc da 6000.4" são registro histórico.
+- Engine: **Unity 6.7 LTS (6000.7.1f1)**, 2D isométrico. Upgrade a partir da 6000.4.4f1 decidido pelo Vini em 2026-12-23; roteiro e estado em `Docs/KnowledgeBundle/upgrade_unity_67.md`. Comentários que citam "a doc da 6000.4" são registro histórico.
 - Linguagem: C#, com separação estrita entre lógica pura (POCO) e adaptadores Unity.
 - Gênero: **combate + exploração com horror cósmico** (referência de estrutura: Zelda), decidido pelo Vini em **2026-09-01**. Dificuldade moderada. O horror cósmico permanece como núcleo **tonal e narrativo**; a **furtividade deixa de ser pilar e vira ferramenta opcional**.
 

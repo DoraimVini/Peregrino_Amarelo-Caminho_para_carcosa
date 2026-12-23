@@ -1,8 +1,8 @@
 ---
 type: Build Plan
 title: Upgrade para a Unity 6.7 LTS
-description: Roteiro, riscos medidos e estado da migração da 6000.4.4f1 para a 6000.7.0f1
-status: preparado, ainda não aberto na 6.7
+description: Roteiro, riscos medidos e estado da migração da 6000.4.4f1 para a 6000.7.1f1
+status: aberto na 6000.7.1f1, sem erro de C#; Burst falhando na máquina do Vini, suítes por confirmar
 data: 2026-12-23
 ---
 
@@ -25,9 +25,19 @@ Decisão do Vini (2026-12-23). Feito na branch `claude/friendly-noether-qsi5w9`;
 
 Os guias oficiais não puderam ser lidos inteiros (rede da sessão); isto veio de busca e do código.
 
+## Primeira abertura (Console do Vini, 2026-12-23)
+
+| mensagem | causa | ação |
+|---|---|---|
+| Burst: `Non 0 exit code (-1073741515)` no `burst-lld` | O código é `0xC0000135`, DLL não encontrada. Ambiente, não projeto. Suspeita: falta o Visual C++ Redistributable x64 | Instalar e reabrir; **a confirmar** |
+| `bar_background_0` fora da textura | `bar_trilho_ornado.png` tem 84×7, mas o `.meta` herdou o recorte 128×16 e borda zero | Corrigido no `.meta`: 84×7, borda `{10,1,12,1}` |
+| `UAC0009`: `DEVELOPMENT_BUILD` depreciado | Guardas do console e dos visualizadores | Só aviso. Trocar exige medir a build de ENTREGA; `ConsoleDeRuntimeTests` protege a guarda |
+| `UAC0005`: `AppDomain.GetAssemblies()` | Ferramentas de Editor e dois testes | Só aviso; limpar depois |
+| Três texturas comprimidas | `Carcosa_Tiles` e dois conceitos do Damião, sem referência em asset nenhum | Nada a fazer agora |
+
 ## Roteiro
 
-1. Abrir esta branch na 6000.7.0f1 e aceitar o upgrade.
+1. Abrir esta branch na 6000.7.1f1 (a instalada) e aceitar o upgrade.
 2. Console sem erro de compilação. Corrigir antes de seguir.
 3. EditMode e PlayMode. Referência na 6.4: 1206 passam e 17 pulados; 83/83.
 4. Olhar em Play: sprites, câmera pixel perfect, texto do HUD, dither dos Nobres.
