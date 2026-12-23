@@ -11,6 +11,28 @@ data: 2026-08-20
 > **Prazo: a build sai amanhã (2026-08-21), decisão do Vini.**
 > Este documento é a lista de verificação, não um relatório. Ordem = risco decrescente.
 
+## Sequência até a entrega (2026-12-23) — leia isto primeiro
+
+Os blocos abaixo são de agosto e parte deles venceu. Reconferido nos arquivos: `productName`,
+`companyName`, colisor do Byakhee, hitbox/hurtbox e HUD persistente **já estão resolvidos**.
+
+**Versão.** A build passa a ser `0.1.0`: Vertical Slice, não lançamento. `0.1.x` = correção sobre
+esta entrega; `0.2.0` = conteúdo novo (Templo do Povo-Serpente); `1.0.0` = jogo completo.
+A tag no Git é `v` + `bundleVersion` e só se cria **depois** do passo 5.
+
+| passo | o que fazer | quem | pronto quando |
+|---|---|---|---|
+| 1 | Abrir na Unity, compilar e rodar EditMode e PlayMode | Unity do Vini | 0 falhas |
+| 2 | Playtest de ponta a ponta (roteiro no Bloco 3) | Vini | chegou ao fim; achados anotados |
+| 3 | Corrigir os achados; bloqueios de progresso primeiro. Decidir o vai e vem da Byakhee e a caixa de fala que cobre meia tela na luta do Rei | Vini decide, agente corrige | suíte verde e trecho rejogado |
+| 4 | Fechar o visível: ícone do executável, piso do Santuário, Escudo do Abdul, última fala | Vini (arte e texto) | nada provisório no caminho crítico |
+| 5 | Build de ENTREGA nova (a última registrada é de 2026-09-10) e jogá-la fora do Editor | Unity do Vini, ou o CI do PR 2 com os segredos | `.exe` jogado do Menu ao fim |
+| 6 | Tag `v0.1.0` e Release | após o ok do Vini | zip publicado |
+
+Depois da entrega: Templo do Povo-Serpente (item 14) numa branch nova.
+
+---
+
 ## Estado de partida (medido em 2026-08-20)
 
 As **6 cenas do caminho** estão no Build Settings e ligadas ponta a ponta:
@@ -36,7 +58,7 @@ os itens abaixo.
 | 1.1 | `productName` | **`"A Maldição da Cidade Pálida"`** | ❌ **Errado.** O título oficial visível ao jogador é **"Caminho para Carcosa"** (decisão do Vini, 2026-08-11, registrada no topo do `CLAUDE.md`). O nome atual é o do **repositório**, que ficou por razões históricas. Hoje a **janela do jogo e o nome do executável** sairiam com o título errado — num envio de edital. |
 | 1.2 | `companyName` | **`DefaultCompany`** | ❌ Vai para o caminho de dados (`%APPDATA%/DefaultCompany/...`) e para as propriedades do `.exe`. Lê como projeto não configurado. |
 | 1.3 | Ícone | **nenhum definido** | ❌ O executável sai com o ícone padrão da Unity. |
-| 1.4 | `bundleVersion` | `1.0` | ⚠️ Decidir se a entrega é `1.0` ou `0.1` — é um Vertical Slice, não um lançamento. |
+| 1.4 | `bundleVersion` | `0.1.0` | ✅ **Definido em 2026-12-23** (era `1.0`): é um Vertical Slice, não um lançamento. |
 
 Resolução: `Tools/FavelaAmarela/Build: preparar identidade` (a criar) ou à mão no Player
 Settings. **Exige a Unity fechada** se for por ferramenta em batch.
